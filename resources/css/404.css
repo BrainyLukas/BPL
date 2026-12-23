@@ -10,7 +10,7 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 5vh;
+    margin: 5vh;
 }
 
 .crow {
@@ -19,7 +19,7 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 5vw;
+    margin: 5vw;
 }
 
 #fourofour {
