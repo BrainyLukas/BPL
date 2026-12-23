@@ -10,6 +10,16 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
+    padding: 5vh;
+}
+
+.crow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 5vw;
 }
 
 #fourofour {
