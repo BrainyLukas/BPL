@@ -6,11 +6,11 @@ header {
     background-color: lightgray;
 
     margin: 0;
-    padding: 1vh 1vw;
+    padding: 1vh, 0, 1vh, 0;
 }
 
 header nav a {
-    margin: 1vh 2vw;
+    margin: 0, 1vw, 0, 1vw;
 }
 
 header nav a:link,
