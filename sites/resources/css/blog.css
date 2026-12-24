@@ -31,7 +31,6 @@
 }
 
 .blog #sidebar li {
-    list-style: none;
     background-color: #00000000;
     
     border-radius: 5px;
@@ -50,3 +49,20 @@
     color: black;
 }
 
+.blog #sidebar ol {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.blog #sidebar > ol {
+    padding-left: 1vw;
+}
+
+.blog #sidebar > ol > ol {
+    padding-left: 2vw;
+}
+
+.blog #sidebar > ol > ol > ol {
+    padding-left: 3vw;
+}
