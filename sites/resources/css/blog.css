@@ -6,15 +6,18 @@
     text-align: left;
     justify-content: start;
 
+    min-height: 100vh;
+    
     padding-left: 0;
 }
 
 .blog #sidebar {
-    min-height: 0;
+    min-width: 0;
     max-width: 50vw;
     width: 12.5vw;
 
-    border-right: 2.5px solid #ffa9de;
+    border-right: 2.5px solid black;
+    margin-right: 2.5vw;
 
     border-radius: 0 10px 10px 0;;
 
@@ -30,6 +33,9 @@
 .blog #sidebar li {
     list-style: none;
     background-color: #00000000;
+    
+    border-radius: 5px;
+    padding: 5px;
 }
 
 .blog #sidebar li:hover {
@@ -37,7 +43,7 @@
 }
 
 .blog #sidebar li span.header {
-    color: darkgray;
+    color: white;
 }
 
 .blog #sidebar li span.name {
