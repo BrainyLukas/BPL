@@ -32,12 +32,12 @@ header nav a:hover {
     text-decoration: underline;
 }
 
-header > a:link,
-header > a:visited,
-header > a:active {
+#headerLogoText:link,
+#headerLogoText:visited,
+#headerLogoText:active {
     text-decoration: none;
 }
 
-header > a:hover span.hover > {
+#headerLogoText:hover .hover span {
     text-decoration: underline;
 }
