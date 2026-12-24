@@ -31,3 +31,13 @@ header nav a:hover {
     color: chocolate;
     text-decoration: underline;
 }
+
+header > a:link,
+header > a:visited,
+header > a:active {
+    text-decoration: none;
+}
+
+header > a:hover span.hover span > * {
+    text-decoration: underline;
+}
