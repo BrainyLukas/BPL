@@ -14,11 +14,10 @@
     max-width: 50vw;
     width: 12.5vw;
 
-    border-right: 2.5vw;
+    border-right: 2.5vw solid #ff009d;
 
-    border-radius: 5vw;
+    border-radius: 0 10px 10px 0;;
 
-    border-color: #ff009d;
     background-color: #ff751f;
 }
 
