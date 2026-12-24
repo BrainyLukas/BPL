@@ -38,6 +38,6 @@ header > a:active {
     text-decoration: none;
 }
 
-header > a:hover span.hover span > * {
+header > a:hover span.hover > {
     text-decoration: underline;
 }
