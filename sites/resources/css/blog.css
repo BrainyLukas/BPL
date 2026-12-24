@@ -13,6 +13,13 @@
     min-height: 0;
     max-width: 50vw;
     width: 12.5vw;
+
+    border-right: 2.5vw;
+
+    border-radius: 5vw;
+
+    border-color: #ff009d;
+    background-color: #ff751f;
 }
 
 .blog #content {
