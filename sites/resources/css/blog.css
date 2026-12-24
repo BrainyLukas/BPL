@@ -5,6 +5,8 @@
     align-items: left;
     text-align: left;
     justify-content: start;
+
+    padding-left: 0;
 }
 
 .blog #sidebar {
