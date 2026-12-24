@@ -10,7 +10,7 @@ header {
 }
 
 header nav a {
-    margin: 0 1vw;
+    padding: 0 1vw;
 }
 
 header nav a:link,
