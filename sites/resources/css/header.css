@@ -44,5 +44,5 @@ header nav a:hover {
 }
 
 #headerLogoText:hover .hoverweight {
-    font-weight: bold;
+    font-weight: lighter;
 }
