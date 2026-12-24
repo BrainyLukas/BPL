@@ -14,11 +14,11 @@
     max-width: 50vw;
     width: 12.5vw;
 
-    border-right: 2.5vw solid #ff009d;
+    border-right: 2.5px solid #ffa9de;
 
     border-radius: 0 10px 10px 0;;
 
-    background-color: #ff751f;
+    background-color: #afafaf;
 }
 
 .blog #content {
@@ -29,6 +29,11 @@
 
 .blog #sidebar li {
     list-style: none;
+    background-color: #00000000;
+}
+
+.blog #sidebar li:hover {
+    background-color: #00000080;
 }
 
 .blog #sidebar li span.header {
