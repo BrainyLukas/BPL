@@ -19,7 +19,7 @@
     border-right: 2.5px solid black;
     margin-right: 2.5vw;
 
-    border-radius: 0 10px 10px 0;;
+    border-radius: 0 10px 10px 0;
 
     background-color: #afafaf;
 }
@@ -55,14 +55,14 @@
     margin: 0;
 }
 
-.blog #sidebar > ol {
+.blog #sidebar > ol > li {
     padding-left: 1vw;
 }
 
-.blog #sidebar > ol > ol {
+.blog #sidebar > ol > ol > li {
     padding-left: 2vw;
 }
 
-.blog #sidebar > ol > ol > ol {
+.blog #sidebar > ol > ol > ol > li {
     padding-left: 3vw;
 }
