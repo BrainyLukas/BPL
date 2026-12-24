@@ -36,8 +36,13 @@ header nav a:hover {
 #headerLogoText:visited,
 #headerLogoText:active {
     text-decoration: none;
+    font-weight: normal;
 }
 
-#headerLogoText:hover .hover {
+#headerLogoText:hover .hoverunderline {
     text-decoration: underline;
+}
+
+#headerLogoText:hover .hoverweight {
+    font-weight: bold;
 }
