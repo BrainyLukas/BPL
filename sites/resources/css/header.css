@@ -3,7 +3,7 @@ header {
     justify-content: space-around;
     align-items: center;
 
-    background-color: purple;
+    background-color: lightgray;
 
     margin: 0;
 }
@@ -12,13 +12,15 @@ header nav a:link,
 header nav a:visited {
     color: black;
     font-style: normal;
+    text-decoration: none;
 }
 
 header nav a:active {
     color: #4d1d00;
+    text-decoration: none;
 }
 
 header nav a:hover {
-    font-style: oblique;
     color: chocolate;
+    text-decoration: underline;
 }
