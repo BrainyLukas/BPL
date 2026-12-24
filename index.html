@@ -10,7 +10,7 @@
     <title>BPL - Home</title>
 </head>
 <body>
-    <header class="noselect">
+    <header id="header" class="noselect">
         <a id="headerLogoText" href="https://brainylukas.github.io/BPL/"><h1><span class="hoverweight" style="color: #ff009d;">Brainy</span> <span class="hoverunderline" style="color: black;">Password</span><sup><span class="hoverunderline" style="color: #ff751f;">Lock</span></sup></h1></a>
 
         <nav>
@@ -29,8 +29,9 @@
     <div class="blog">
         <div id="sidebar">
             <ol id="root" class="toc">
-                <li><div href="#about"><span class="header">H1</span> <span class="headerName">About</span></div></li>
+                <li><div onclick="location.href='#header'" style="cursor: pointer;"><span class="header">H1</span><span style="color: #ff009d;">Brainy</span> <span style="color: black;">Password</span><sup><span class="hoverunderline" style="color: #ff751f;">Lock</span></sup></div></li>
                 <ol id="h1-toc" class="toc">
+                    <li><div onclick="location.href='#about'" style="cursor: pointer;"><span class="header">H2</span>About</div></li>
                 </ol>
             </ol>
         </div>
